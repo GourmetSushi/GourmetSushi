@@ -1,11 +1,11 @@
-# gourmetsushi
+### gourmetsushi
 
-Student in Singapore. I like information security, networking and systems tooling, and making games.
+singapore · infosec, systems tooling, and game dev.
 
-### Projects
+#### projects
 
-Nothing public to link just yet. Currently working on a small TLS and HTTP security header auditing CLI in Python, and a Roblox game in Luau.
+- [tlsprobe](https://github.com/GourmetSushi/tlsprobe) — zero-dependency python cli for auditing tls certificates and http security headers
 
-### Tools
+#### tools
 
-python · luau · bash · linux · git
+`python · luau · bash · linux · git`
