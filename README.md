@@ -1,6 +1,6 @@
 ### gourmetsushi
 
-singapore · infosec, systems tooling, and game dev.
+singapore · infosec and systems tooling.
 
 #### projects
 
@@ -8,4 +8,4 @@ singapore · infosec, systems tooling, and game dev.
 
 #### tools
 
-`python · luau · bash · linux · git`
+`python · bash · linux · git`
