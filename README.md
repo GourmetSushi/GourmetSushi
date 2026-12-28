@@ -1,11 +1,15 @@
-![Pixel art of a salmon nigiri beside a tiny terminal prompt](mark.svg)
+![Salmon nigiri beside a terminal prompt](mark.svg)
 
-I switched from CachyOS back to Windows. I still spend too much time checking whether a tweak actually makes my PC faster.
+I’m into digital forensics and PC performance. Two questions I keep coming back to: what changed, and how do I prove it?
 
-[tlsprobe](https://github.com/GourmetSushi/tlsprobe) checks a site's TLS certificate and HTTP security headers using just the Python standard library.
+### Packet captures
 
-[Needleburst](https://github.com/GourmetSushi/needleburst) searches files for several strings at once. [The benchmark](https://github.com/GourmetSushi/needleburst#benchmark-and-scope) compares the same search with and without AVX2.
+[**PacketFolio**](https://github.com/GourmetSushi/PacketFolio) opens captures offline. Pick a packet, click a field and see which bytes it came from. The [sample capture](https://github.com/GourmetSushi/PacketFolio/releases/latest/download/PacketFolio.html) starts with a DNS lookup and ends with HTTP.
 
-[DoneSift](https://github.com/GourmetSushi/donesift) checks whether a job left the right files behind. The idea came from an AI agent telling me a project was done when it was still sitting on my PC.
+### Other experiments
 
-[Why a backup can pass the wrong check](notes/backup.md) · [Latest DoneSift release](https://github.com/GourmetSushi/donesift/releases/latest) · [Latest Needleburst release](https://github.com/GourmetSushi/needleburst/releases/latest) · [LinkedIn](https://www.linkedin.com/in/janeirobeinsau)
+- [BloodPerf](https://github.com/GourmetSushi/BloodPerf) compares assembly from two Windows builds. A smaller function isn’t necessarily faster, so it measures runtime separately.
+- [Needleburst](https://github.com/GourmetSushi/needleburst#benchmark-and-scope) runs the same file search with and without AVX2.
+- [DoneSift](https://github.com/GourmetSushi/donesift) came from an AI agent telling me a project was done when it was still sitting on my PC. It checks what a job actually left behind.
+
+[Why a backup can pass the wrong check](notes/backup.md) · [LinkedIn](https://www.linkedin.com/in/janeirobeinsau)
