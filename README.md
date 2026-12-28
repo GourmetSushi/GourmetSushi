@@ -1,12 +1,14 @@
 ![Pixel salmon nigiri and a trace of the eight packets in the demo](mark.svg)
 
-I use Wireshark in class, so the first question I'd ask about [PacketFolio](https://github.com/GourmetSushi/PacketFolio) is the same one you're probably thinking. Why wouldn't I just use Wireshark?
+I use Wireshark in class, so the first question I'd ask about [Hemaframe](https://github.com/GourmetSushi/Hemaframe) is the same one you're probably thinking. Why wouldn't I just use Wireshark?
 
 Most of the time I would. What I wanted was a quick way to put two captures side by side and ask an AI what changed without handing it the contents of every packet.
 
-**[Try the eight-packet demo](https://github.com/GourmetSushi/PacketFolio/releases/latest/download/PacketFolio.html)** · [Windows build](https://github.com/GourmetSushi/PacketFolio/releases/latest) · [How the agent sees it](https://github.com/GourmetSushi/PacketFolio#optional-mcp-server)
+The [Blood CLI](https://github.com/GourmetSushi/Hemaframe/blob/main/WORKBENCH.md) can also follow the TCP conversation in the demo without Wireshark installed.
 
-Open the downloaded file and click **HTTP**. It takes you to packet 6. Select **First line** to see exactly which bytes back up the label.
+**[Try the eight-packet demo](https://github.com/GourmetSushi/Hemaframe/releases/latest/download/Hemaframe.html)** · [Windows build](https://github.com/GourmetSushi/Hemaframe/releases/latest) · [How the agent sees it](https://github.com/GourmetSushi/Hemaframe#optional-mcp-server)
+
+Open the HTML demo and click **HTTP**. It takes you to packet 6. Select **First line** to see exactly which bytes back up the label.
 
 ### On my PC
 
