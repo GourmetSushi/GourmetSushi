@@ -1,15 +1,17 @@
-![Salmon nigiri beside a terminal prompt](mark.svg)
+![Pixel salmon nigiri and a trace of the eight packets in the demo](mark.svg)
 
-I’m into digital forensics and PC performance. Two questions I keep coming back to: what changed, and how do I prove it?
+I use Wireshark in class, so the first question I'd ask about [PacketFolio](https://github.com/GourmetSushi/PacketFolio) is the same one you're probably thinking. Why wouldn't I just use Wireshark?
 
-### Packet captures
+Most of the time I would. What I wanted was a quick way to put two captures side by side and ask an AI what changed without handing it the contents of every packet.
 
-[**PacketFolio**](https://github.com/GourmetSushi/PacketFolio) opens captures offline. Pick a packet, click a field and see which bytes it came from. The [sample capture](https://github.com/GourmetSushi/PacketFolio/releases/latest/download/PacketFolio.html) starts with a DNS lookup and ends with HTTP.
+**[Try the eight-packet demo](https://github.com/GourmetSushi/PacketFolio/releases/latest/download/PacketFolio.html)** · [Windows build](https://github.com/GourmetSushi/PacketFolio/releases/latest) · [How the agent sees it](https://github.com/GourmetSushi/PacketFolio#optional-mcp-server)
 
-### Other experiments
+Open the downloaded file and click **HTTP**. It takes you to packet 6. Select **First line** to see exactly which bytes back up the label.
 
-- [BloodPerf](https://github.com/GourmetSushi/BloodPerf) compares assembly from two Windows builds. A smaller function isn’t necessarily faster, so it measures runtime separately.
-- [Needleburst](https://github.com/GourmetSushi/needleburst#benchmark-and-scope) runs the same file search with and without AVX2.
-- [DoneSift](https://github.com/GourmetSushi/donesift) came from an AI agent telling me a project was done when it was still sitting on my PC. It checks what a job actually left behind.
+### On my PC
 
-[Why a backup can pass the wrong check](notes/backup.md) · [LinkedIn](https://www.linkedin.com/in/janeirobeinsau)
+I switched from CachyOS back to Windows. I'm still curious whether half the tweaks people recommend actually make anything faster.
+
+[BloodPerf](https://github.com/GourmetSushi/BloodPerf) compares the assembly from two Blood builds on Windows. [Needleburst](https://github.com/GourmetSushi/needleburst#benchmark-and-scope) is a more specific experiment: how much does AVX2 help when you're looking for a few strings in a file?
+
+[Notes on checking backups](notes/backup.md) · [LinkedIn](https://www.linkedin.com/in/janeirobeinsau)
