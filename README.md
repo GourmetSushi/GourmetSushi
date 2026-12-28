@@ -1,21 +1,11 @@
-![GourmetSushi · Security operations and systems tooling](mark.svg)
+![Pixel art of a salmon nigiri beside a tiny terminal prompt](mark.svg)
 
-Cybersecurity & digital forensics · Singapore
+I switched from CachyOS back to Windows. I still spend too much time checking whether a tweak actually makes my PC faster.
 
-I like small tools that make automation easier to check. My background is in access reviews, alerting and workflow automation. I'm interested in security operations and detection, especially what happens when a process reports success but the evidence says otherwise.
+[tlsprobe](https://github.com/GourmetSushi/tlsprobe) checks a site's TLS certificate and HTTP security headers using just the Python standard library.
 
-## Selected work
+[Needleburst](https://github.com/GourmetSushi/needleburst) searches files for several strings at once. [The benchmark](https://github.com/GourmetSushi/needleburst#benchmark-and-scope) compares the same search with and without AVX2.
 
-| Project | Question it answers | Built with |
-| :-- | :-- | :-- |
-| [**DoneSift**](https://github.com/GourmetSushi/donesift) | The job finished. Did it deliver the right files? | Blood |
-| [**tlsprobe**](https://github.com/GourmetSushi/tlsprobe) | What do a site's certificate and HTTP security headers tell me? | Python |
-| [**Needleburst**](https://github.com/GourmetSushi/needleburst) | Can a faster search still catch overlapping matches across a buffer boundary? | Rust, AVX2 and a Blood reference |
+[DoneSift](https://github.com/GourmetSushi/donesift) checks whether a job left the right files behind. The idea came from an AI agent telling me a project was done when it was still sitting on my PC.
 
-**Try one:** [Download DoneSift](https://github.com/GourmetSushi/donesift/releases/latest), extract it and run `Try.cmd` on Windows x64 with AVX2. The first example fails on purpose: a report exists, but its delivery copy never arrived.
-
-## How I work
-
-I use AI for implementation, testing and documentation. DoneSift and Needleburst started as AI-written builds under my direction. The example inputs, tests and limitations are there so you can check the results yourself.
-
-[LinkedIn](https://www.linkedin.com/in/janeirobeinsau) · [DoneSift tests](https://github.com/GourmetSushi/donesift/blob/main/tests/check.py) · [Needleburst benchmark](https://github.com/GourmetSushi/needleburst#benchmark-and-scope)
+[Why a backup can pass the wrong check](notes/backup.md) · [Latest DoneSift release](https://github.com/GourmetSushi/donesift/releases/latest) · [Latest Needleburst release](https://github.com/GourmetSushi/needleburst/releases/latest) · [LinkedIn](https://www.linkedin.com/in/janeirobeinsau)
