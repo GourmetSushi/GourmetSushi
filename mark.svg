@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 196" role="img" aria-label="GourmetSushi · Security operations and systems tooling">
+<rect width="1060" height="196" rx="14" fill="#10252c"/>
+<g transform="translate(42 40)"><path d="M0 94h111" stroke="#65d4b6" stroke-width="4"/><path fill="#e9efe8" d="M11 72Q12 36 54 36T98 72v10H11Z"/><path fill="#ff9977" d="M1 51Q10 10 54 10t54 41l-8 7Q55 41 9 58Z"/><path d="M25 47l18-32m7 29 17-31m9 34 13-22" stroke="#10252c" stroke-width="5"/><path fill="#65d4b6" d="M105 92h9v9h-9z"/></g>
+<text x="192" y="96" fill="#f4f4ed" font-family="Segoe UI,Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">GourmetSushi</text>
+<text x="195" y="137" fill="#95dcce" font-family="Consolas,monospace" font-size="21">security operations / systems tooling</text>
+<g stroke="#386069" fill="none" stroke-width="2"><path d="M762 43h239M762 98h239M762 153h239"/></g>
+<g stroke="#65d4b6" stroke-width="5" fill="none"><path d="M762 98h35l16-24 21 48 21-79 21 110 21-78 19 23h85"/></g><circle cx="1001" cy="98" r="7" fill="#ff9977"/></svg>
