@@ -1,14 +1,18 @@
 ![Pixel salmon nigiri and a trace of the eight packets in the demo](mark.svg)
 
-I use Wireshark in class, so the first question I'd ask about [Hemaframe](https://github.com/GourmetSushi/Hemaframe) is the same one you're probably thinking. Why wouldn't I just use Wireshark?
+I study cybersecurity and digital forensics. I use Wireshark in class, and I keep coming back to one question: how do I follow a conversation without losing sight of what happened around it?
 
-Most of the time I would. What I wanted was a quick way to put two captures side by side and ask an AI what changed without handing it the contents of every packet.
+### [Hemaframe](https://github.com/GourmetSushi/Hemaframe)
 
-The [Blood CLI](https://github.com/GourmetSushi/Hemaframe/blob/main/WORKBENCH.md) can also follow the TCP conversation in the demo without Wireshark installed.
+A Windows packet analyzer written in [Blood](https://github.com/anomalyco/blood). Pin a TCP conversation, inspect a different packet, then jump back without clearing the display filter. You can also compare two captures and go straight to the frames behind a new conversation.
 
-**[Try the eight-packet demo](https://github.com/GourmetSushi/Hemaframe/releases/latest/download/Hemaframe.html)** · [Windows build](https://github.com/GourmetSushi/Hemaframe/releases/latest) · [How the agent sees it](https://github.com/GourmetSushi/Hemaframe#optional-mcp-server)
+**[Windows download and setup](https://github.com/GourmetSushi/Hemaframe#hemaframe)** · [How TCP Focus works](https://github.com/GourmetSushi/Hemaframe/blob/main/CONTEXT.md) · [Read-only MCP tools](https://github.com/GourmetSushi/Hemaframe/blob/main/native/README.md#offline-evidence)
 
-Open the HTML demo and click **HTTP**. It takes you to packet 6. Select **First line** to see exactly which bytes back up the label.
+The demo works offline. Select frame 6, click **Pin TCP**, then select frame 1. **Next** takes you back into the pinned conversation. Click a port to see the bytes behind it.
+
+### Before sharing a capture
+
+[vein-pcapng](https://github.com/GourmetSushi/vein-pcapng) checks for embedded secrets blocks, comments and other metadata without printing their contents. A clean result doesn’t mean the packet payloads are safe to share.
 
 ### On my PC
 
